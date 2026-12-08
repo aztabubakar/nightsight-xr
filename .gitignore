@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode local state and build outputs
+build/
+DerivedData/
+.build/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.xcarchive
+*.swp
+
+# Swift Package Manager
+Packages/
+.swiftpm/
+
+# Signing material and secrets (never commit)
+*.mobileprovision
+*.provisionprofile
+*.p12
+*.p8
+*.cer
+*.pem
+*.key
+*.keychain
+*.keychain-db
+.env
+.env.*
+GoogleService-Info.plist
