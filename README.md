@@ -59,6 +59,7 @@ For existing NightSight users, replace only `ContentView.swift` in your original
 - [Architecture and algorithms](docs/ARCHITECTURE.md)
 - [Installation and troubleshooting](docs/INSTALLATION.md)
 - [Pilot test evidence and verification plan](docs/TESTING.md)
+- [Field testing (founder-reported)](docs/TESTING.md#field-testing-founder-reported): founder reports testing with 100 secondary-school students, with parental consent, at three schools in Ilorin and Offa, Kwara State, through SSforGG.
 - [Safety, privacy and limitations](docs/SAFETY_PRIVACY.md)
 - [Roadmap](docs/ROADMAP.md)
 - [Release history](CHANGELOG.md)
@@ -72,7 +73,7 @@ NightSight XR is an experimental research prototype, not a validated mobility ai
 
 ## Ownership and contributions
 
-Oursight Technologies / Azeez Abubakar. Public visibility alone does not grant an open-source license. No redistribution or modification license has been selected in this package. Contact the project owner before reusing or distributing the software or brand assets. Report defects with reproducible steps and redacted screenshots; do not include credentials or private camera images.
+Oursight Technologies / Azeez Abubakar. This project is released under the MIT License (see [LICENSE](LICENSE)). Report defects with reproducible steps and redacted screenshots; do not include credentials or private camera images.
 
 ## Original project notes (README.txt from the earlier v0.4 delivery, verbatim)
 
@@ -88,4 +89,3 @@ Validation: Swift syntax parse only; no iOS SDK build or physical testing perfor
 
 MIT License. Copyright (c) 2026 Oursight Technologies. See [LICENSE](LICENSE).
 
-> Note: the package README above (under "Ownership and contributions") and `CONTRIBUTING.md` and `docs/SAFETY_PRIVACY.md` say that no open-source license had been selected. The MIT license in this repository was added on the project owner's instruction. Those original statements are left unchanged.
