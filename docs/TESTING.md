@@ -12,9 +12,11 @@ Developer-reported physical iPhone testing, December 2026. The project lead iden
 
 The founder reports that NightSight was tested with **100 secondary-school students**, with **parental consent**, through SSforGG (Sustainable Solutions for Green Growth), at:
 
-- Government Day Secondary School, Pakata, Ilorin, Kwara State, Nigeria
-- Government Girls Grammar School, Okesuna, Ilorin, Kwara State, Nigeria
-- St. Clare's Anglican Girls Grammar School, Offa, Kwara State, Nigeria
+- Government Day Secondary School, Pakata, Ilorin, Kwara State, Nigeria: 33 students
+- Government Girls Grammar School, Okesuna, Ilorin, Kwara State, Nigeria: 33 students
+- St. Clare's Anglican Girls Grammar School, Offa, Kwara State, Nigeria: 34 students
+
+Total: 100 students, aged 12–16 (founder-reported).
 
 The students used it to see in low-light conditions to read and study, learn, and stay safe.
 
