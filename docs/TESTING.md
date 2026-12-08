@@ -16,11 +16,11 @@ The founder reports that NightSight was tested with **100 secondary-school stude
 - Government Girls Grammar School, Okesuna, Ilorin, Kwara State, Nigeria: 33 students
 - St. Clare's Anglican Girls Grammar School, Offa, Kwara State, Nigeria: 34 students
 
-Total: 100 students, aged 12–16 (founder-reported).
+Total: 100 students, aged 12–16 (founder-reported). The testing took place in October 2026 (founder-reported).
 
 The students used it to see in low-light conditions to read and study, learn, and stay safe.
 
-This is founder-reported. Structured results (dates, method, measurements) will be published as they are documented. No personal data or images of children are published.
+This is founder-reported. Structured results (method, measurements) will be published as they are documented. No personal data or images of children are published.
 
 ## Evidence
 The two images below are crops of the supplied v0.4 screenshots, removing controls and warning overlays for a cleaner demo. They show actual rendered output, not a simulation. Original images remain with the project owner. Camera scenes from the vehicle and personal photos are excluded from the public package for privacy.
