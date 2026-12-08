@@ -8,6 +8,18 @@ Developer-reported physical iPhone testing, December 2026. The project lead iden
 | NS-002 | v0.4, indoor LiDAR, 5 m cutoff | Amber hatch and edge highlighting visible; dual-eye display works; screenshot shows 90% in range, 2.50 m center. Smooth depth and Depth edges enabled. |
 | NS-003 | v0.4, nighttime outdoor scenes captured from inside a vehicle | Visible scene details including buildings and vehicles; screenshot EV readouts 2.2, 2.9 and 3.0; noise reduction 100%. Bright light glare, clipped highlights and blur remain. Vehicle motion is not established. |
 
+## Field testing (founder-reported)
+
+The founder reports that NightSight was tested with **100 secondary-school students**, with **parental consent**, through SSforGG (Sustainable Solutions for Green Growth), at:
+
+- Government Day Secondary School, Pakata, Ilorin, Kwara State, Nigeria
+- Government Girls Grammar School, Okesuna, Ilorin, Kwara State, Nigeria
+- St. Clare's Anglican Girls Grammar School, Offa, Kwara State, Nigeria
+
+The students used it to see in low-light conditions to read and study, learn, and stay safe.
+
+This is founder-reported. Structured results (dates, method, measurements) will be published as they are documented. No personal data or images of children are published.
+
 ## Evidence
 The two images below are crops of the supplied v0.4 screenshots, removing controls and warning overlays for a cleaner demo. They show actual rendered output, not a simulation. Original images remain with the project owner. Camera scenes from the vehicle and personal photos are excluded from the public package for privacy.
 
